@@ -16,7 +16,7 @@ The `global.yml` file holds settings that apply to the entire plugin. It's locat
 
 ## Dice Settings
 
-Settings for the [[Dice]] item.
+Settings for the Dice item.
 
 | Setting | Type | Default | Description |
 | :--- | :--- | :--- | :--- |
